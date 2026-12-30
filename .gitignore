@@ -1,0 +1,16 @@
+.env*
+*.sqlite*
+*.db
+*.db-*
+*.pem
+*.key
+*.pfx
+*.log
+*.zip
+*.bak
+*.tmp
+*.new
+owner-code.txt
+NexusFriends/
+snapshots/
+node_modules/

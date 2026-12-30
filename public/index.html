@@ -1,0 +1,23 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><title>Nexus · Для друзей</title><meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content"><link rel="icon" href="/icon.svg"><link rel="manifest" href="/app.webmanifest"><link rel="stylesheet" href="/style.css"><script defer src="/ui.js"></script><link rel="stylesheet" href="/admin.css"><script defer src="/admin.js"></script><script defer src="/qrcode.js"></script><script defer src="/protection.js"></script></head><body>
+<section id="gate">
+<div class="cover"><div class="brand"><img src="/icon.svg">Nexus</div>
+<svg viewBox="0 0 500 390" class="space" aria-hidden="true">
+<defs><radialGradient id="p" cx=".28" cy=".2" r=".77"><stop stop-color="#e7d5ff"/><stop offset=".35" stop-color="#a290ff"/><stop offset=".7" stop-color="#6653e5"/><stop offset="1" stop-color="#312478"/></radialGradient><linearGradient id="q" x2=".8" y2="1"><stop stop-color="#cdfff3"/><stop offset="1" stop-color="#39bca4"/></linearGradient></defs>
+<g transform="rotate(-23 250 195)" fill="none" stroke="#baafff"><ellipse cx="250" cy="195" rx="242" ry="101" opacity=".27"/><ellipse cx="250" cy="195" rx="203" ry="65" opacity=".6"/><circle cx="250" cy="195" r="112" fill="url(#p)" stroke="none"/><path d="M47 195a203 65 0 0 0 406 0" stroke-width="3"/><circle cx="83" cy="158" r="16" fill="url(#q)" stroke="none"/><circle cx="433" cy="260" r="25" fill="url(#p)" stroke="none"/></g>
+<path fill="#fff" d="M232 144h38a27 27 0 0 1 27 27v12a27 27 0 0 1-27 27h-25l-26 16 3-18a27 27 0 0 1-17-25v-12a27 27 0 0 1 27-27"/><g fill="#8366f4"><circle cx="232" cy="177" r="5"/><circle cx="251" cy="177" r="5"/><circle cx="270" cy="177" r="5"/></g>
+<path fill="#fff" d="M85 70l4 14 14 4-14 4-4 14-4-14-14-4 14-4zm302 242 3 10 10 3-10 3-3 10-3-10-10-3 10-3zM370 29l2 8 8 2-8 2-2 8-2-8-8-2 8-2z"/></svg>
+<div><h1>Свой круг<span>.</span></h1><p>Место для тебя и твоих друзей</p></div></div>
+<div class="login"><div class="brand mobile"><img src="/icon.svg">Nexus</div><div id="auth">Подключение…</div></div></section>
+<main hidden><aside><header><div class="brand"><img src="/icon.svg">Nexus</div><button data-a="new" class="primary" title="Создать чат">＋</button></header>
+<input id="filter" placeholder="Поиск чатов" type="search"><div id="rooms"></div><footer><button id="self" data-a="profile"></button><button hidden data-a="admin" title="Панель администратора" id="inv">Панель админа</button><button data-a="settings" title="Настройки">⚙</button></footer></aside>
+<article><header><button class="mobile" data-a="back">‹</button><button id="current" data-a="info"></button><button id="call" data-a="call" title="Звонок">Звонок</button><button data-a="search" title="Поиск сообщений">Поиск</button></header>
+<input type="search" hidden id="search" placeholder="Найти сообщение"><button hidden id="pin"></button>
+<div id="feed"></div><div class="bottom"><button hidden id="context" data-a="cancel"></button>
+<form id="send"><button type="button" data-a="attach" title="Прикрепить файл">＋</button><input id="upload" hidden type="file"><textarea rows="1" maxlength="6000" placeholder="Написать сообщение…" id="text"></textarea><button type="button" data-a="record" id="rec" title="Голосовое сообщение">🎙</button><button class="primary" title="Отправить">↑</button></form></div></article></main>
+<section hidden id="admin">
+<nav><div class="brand"><img src="/icon.svg">Nexus</div><small>Управление</small><div id="sections"></div><button data-a="messenger">← В мессенджер</button></nav>
+<section id="workspace"><div class="heading"><h2 id="heading"></h2><button class="primary" data-a="create">＋ Создать аккаунт</button></div><div id="toolbar"></div><div id="content"></div></section>
+</section>
+<dialog></dialog><div id="toast" hidden></div>
+<section id="talk" hidden><strong id="who"></strong><video autoplay playsinline id="remote"></video><video muted autoplay playsinline id="local"></video><div id="controls"></div></section>
+</body></html>

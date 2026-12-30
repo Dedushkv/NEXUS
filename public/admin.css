@@ -1,0 +1,29 @@
+#admin{display:grid;grid-template-columns:245px 1fr;height:100dvh;background:radial-gradient(ellipse at 75% 4%,#7763f611,transparent 58%)}
+#admin nav{background:var(--panel);padding:30px 16px;display:flex;flex-direction:column;border-right:1px solid var(--border);gap:10px}
+#admin nav .brand{margin:0 12px 30px}
+#admin nav small{padding-left:14px;letter-spacing:1.6px;text-transform:uppercase;font-size:11px}
+#sections{display:grid;gap:6px}
+#sections button{text-align:left;background:transparent;color:var(--low)}
+#sections button:hover{background:var(--soft)}
+#sections button.selected{background:var(--accent);color:white}
+#admin nav>button{margin-top:auto}
+#workspace{overflow:auto;padding:clamp(20px,5vw,75px);min-width:0}
+#workspace>*{max-width:980px;margin:auto}
+#workspace .heading,.person{display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:space-between}
+#workspace .heading{margin-bottom:30px}
+#content h3{margin:32px 0 12px}
+.person,.placeholder,.metric{border:1px solid var(--border);border-radius:17px;background:var(--panel);padding:18px;margin:6px 0}
+.person .copy{min-width:115px}
+.person button{padding:10px 12px;font-size:13px}
+.badge{color:var(--link);padding:5px 10px;background:var(--soft);border-radius:10px}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.metric{text-align:left;display:grid;gap:10px;align-content:space-between}
+.metric strong{font-size:32px}
+.metric:hover{background:var(--soft)}
+#memberQuery{margin-bottom:12px}
+#inv{color:var(--link)}
+@media(max-width:850px){#admin{grid-template-columns:1fr;grid-template-rows:auto 1fr}#admin nav{display:grid;grid-template-columns:1fr auto;padding:10px}#admin nav .brand{margin:0}#admin nav small{display:none}#sections{grid-row:2;grid-column:span 2;display:flex;overflow:auto}#sections button{white-space:nowrap;padding:9px;font-size:13px}.metrics{gap:4px}.metric{padding:10px}.metric small{font-size:12px}.person{gap:8px;padding:13px}}
+
+#qr{width:min(252px,100%);height:auto;justify-self:center;image-rendering:pixelated}.keys{border-radius:12px;padding:12px;background:var(--soft);font-size:clamp(11px,3vw,16px);line-height:1.75;overflow:auto}#admin nav{overflow:auto}dialog .person{margin:0;padding:10px}dialog code{overflow-wrap:anywhere}
+
+#pinSettings select{display:block;width:100%;margin-top:5px;padding:12px;border:0;border-radius:12px;background:var(--soft);color:var(--fg);font:inherit}#unlock input{text-align:center;font-size:21px;letter-spacing:4px}#pinError{color:#f88787}
